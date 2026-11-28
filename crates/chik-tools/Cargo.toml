@@ -17,6 +17,7 @@ openssl = ["clvkr/openssl", "chik-sha2/openssl"]
 [dependencies]
 chik-protocol = { workspace = true }
 chik-traits = { workspace = true }
+chik_streamable_macro = { workspace = true }
 chik-puzzles = { workspace = true }
 clvk-utils = { workspace = true }
 clvk-traits = { workspace = true }
@@ -95,4 +96,9 @@ bench = false
 [[bin]]
 name = "run-generator"
 test = false
+bench = false
+
+[[bin]]
+name = "export-vdf-proofs"
+test = true
 bench = false

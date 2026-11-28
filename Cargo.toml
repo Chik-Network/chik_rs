@@ -16,7 +16,7 @@ repository = "https://github.com/Chik-Network/chik_rs"
 members = ["crates/*", "crates/*/fuzz", "wasm", "wheel"]
 
 [workspace.package]
-version = "0.53.0"
+version = "0.54.0"
 
 [workspace.lints.rust]
 rust_2018_idioms = { level = "deny", priority = -1 }
@@ -119,51 +119,51 @@ lto = "thin"
 bench = false
 
 [workspace.dependencies]
-chik_py_streamable_macro = { path = "./crates/chik_py_streamable_macro", version = "0.53.0" }
-chik_streamable_macro = { path = "./crates/chik_streamable_macro", version = "0.53.0" }
-chik-bls = { path = "./crates/chik-bls", version = "0.53.0" }
-chik-client = { path = "./crates/chik-client", version = "0.53.0" }
-chik-consensus = { path = "./crates/chik-consensus", version = "0.53.0" }
-chik-datalayer = { path = "./crates/chik-datalayer", version = "0.53.0" }
-chik-datalayer-macro = { path = "./crates/chik-datalayer/macro", version = "0.53.0" }
-chik-protocol = { path = "./crates/chik-protocol", version = "0.53.0" }
-chik-secp = { path = "./crates/chik-secp", version = "0.53.0" }
-chik-ssl = { path = "./crates/chik-ssl", version = "0.53.0" }
-chik-traits = { path = "./crates/chik-traits", version = "0.53.0" }
-chik-puzzle-types = { path = "./crates/chik-puzzle-types", version = "0.53.0" }
-chik-sha2 = { path = "./crates/chik-sha2", version = "0.53.0" }
-chik-serde = { path = "./crates/chik-serde", version = "0.53.0" }
-clvk-traits = { path = "./crates/clvk-traits", version = "0.53.0" }
-clvk-utils = { path = "./crates/clvk-utils", version = "0.53.0" }
-clvk-derive = { path = "./crates/clvk-derive", version = "0.53.0" }
-chik-pos2 = "1.0.1"
-chik-consensus-fuzz = { path = "./crates/chik-consensus/fuzz", version = "0.53.0" }
-chik-bls-fuzz = { path = "./crates/chik-bls/fuzz", version = "0.53.0" }
-chik-datalayer-fuzz = { path = "./crates/chik-datalayer/fuzz", version = "0.53.0" }
-chik-protocol-fuzz = { path = "./crates/chik-protocol/fuzz", version = "0.53.0" }
-chik-puzzle-types-fuzz = { path = "./crates/chik-puzzle-types/fuzz", version = "0.53.0" }
-clvk-traits-fuzz = { path = "./crates/clvk-traits/fuzz", version = "0.53.0" }
-clvk-utils-fuzz = { path = "./crates/clvk-utils/fuzz", version = "0.53.0" }
+chik_py_streamable_macro = { path = "./crates/chik_py_streamable_macro", version = "0.54.0" }
+chik_streamable_macro = { path = "./crates/chik_streamable_macro", version = "0.54.0" }
+chik-bls = { path = "./crates/chik-bls", version = "0.54.0" }
+chik-client = { path = "./crates/chik-client", version = "0.54.0" }
+chik-consensus = { path = "./crates/chik-consensus", version = "0.54.0" }
+chik-datalayer = { path = "./crates/chik-datalayer", version = "0.54.0" }
+chik-datalayer-macro = { path = "./crates/chik-datalayer/macro", version = "0.54.0" }
+chik-protocol = { path = "./crates/chik-protocol", version = "0.54.0" }
+chik-secp = { path = "./crates/chik-secp", version = "0.54.0" }
+chik-ssl = { path = "./crates/chik-ssl", version = "0.54.0" }
+chik-traits = { path = "./crates/chik-traits", version = "0.54.0" }
+chik-puzzle-types = { path = "./crates/chik-puzzle-types", version = "0.54.0" }
+chik-sha2 = { path = "./crates/chik-sha2", version = "0.54.0" }
+chik-serde = { path = "./crates/chik-serde", version = "0.54.0" }
+clvk-traits = { path = "./crates/clvk-traits", version = "0.54.0" }
+clvk-utils = { path = "./crates/clvk-utils", version = "0.54.0" }
+clvk-derive = { path = "./crates/clvk-derive", version = "0.54.0" }
+chik-pos2 = "1.0.0"
+chik-consensus-fuzz = { path = "./crates/chik-consensus/fuzz", version = "0.54.0" }
+chik-bls-fuzz = { path = "./crates/chik-bls/fuzz", version = "0.54.0" }
+chik-datalayer-fuzz = { path = "./crates/chik-datalayer/fuzz", version = "0.54.0" }
+chik-protocol-fuzz = { path = "./crates/chik-protocol/fuzz", version = "0.54.0" }
+chik-puzzle-types-fuzz = { path = "./crates/chik-puzzle-types/fuzz", version = "0.54.0" }
+clvk-traits-fuzz = { path = "./crates/clvk-traits/fuzz", version = "0.54.0" }
+clvk-utils-fuzz = { path = "./crates/clvk-utils/fuzz", version = "0.54.0" }
 blst = { version = "0.3.16", features = ["portable"] }
-clvkr = "0.21.0"
-clvk-fuzzing = "0.21.0"
-syn = "2.0.101"
+clvkr = "0.22.0"
+clvk-fuzzing = "0.22.0"
+syn = "3.0.10"
 quote = "1.0.40"
 proc-macro2 = "1.0.95"
 proc-macro-crate = "1.3.1"
-anyhow = "1.0.97"
+anyhow = "1.0.104"
 sha2 = "0.10.9"
 hkdf = "0.12.0"
-getrandom = { version = "0.4", features = ["sys_rng"] }
+getrandom = { version = "0.4.3", features = ["sys_rng"] }
 hex = "0.4.3"
 thiserror = "2.0.0"
-pyo3 = "0.29.0"
+pyo3 = "0.30.1"
 arbitrary = "1.4.1"
 rand = "0.9"
 criterion = "0.5.1"
 rstest = "0.22.0"
 expect-test = "1.5.0"
-tokio = "1.45.0"
+tokio = "1.54.1"
 tokio-tungstenite = "0.28.0"
 futures-util = "0.3.31"
 tungstenite = "0.28.0"
@@ -173,22 +173,23 @@ num-bigint = "0.4.5"
 text-diff = "0.4.0"
 lazy_static = "1.4.0"
 rcgen = "0.13.2"
-rsa = "0.10.0-rc.18"
+rsa = "0.10.0"
 time = "0.3.47"
-rusqlite = "0.31.0"
-clap = "4.5.38"
-zstd = "0.13.3"
+# Database tools use native SQLite with statement caching.
+rusqlite = { version = "0.41.1", default-features = false, features = ["cache"] }
+clap = "4.6.7"
+zstd = "0.14.3"
 blocking-threadpool = "1.0.1"
 bitflags = "2.6"
 libfuzzer-sys = "0.4"
 wasm-bindgen = "0.2.100"
-openssl = "0.10.71"
+openssl = "0.10.82"
 k256 = "0.14.0"
 p256 = "0.14.0"
 rand_chacha = "0.9.0"
-chik-puzzles = "0.20.4"
-serde = "1.0.219"
-serde_json = "1.0.140"
+chik-puzzles = "0.20.1"
+serde = "1.0.229"
+serde_json = "1.0.149"
 bincode = "1.3.3"
 indoc = "2.0.6"
 linreg = "0.2.0"
