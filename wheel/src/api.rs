@@ -75,7 +75,9 @@ use crate::run_program::{run_chik_program, serialized_length, serialized_length_
 
 use chik_consensus::fast_forward::fast_forward_singleton as native_ff;
 use chik_consensus::get_puzzle_and_solution::get_puzzle_and_solution_for_coin as parse_puzzle_solution;
-use chik_consensus::serde_2026::node_from_bytes_2026_trusted;
+use chik_consensus::serde_2026::{
+    node_from_bytes_2026_trusted, reencode_2026 as native_reencode_2026,
+};
 use chik_consensus::validation_error::{ErrorCode, ValidationErr};
 use clvkr::ChikDialect;
 use clvkr::allocator::NodePtr;
@@ -152,6 +154,35 @@ pub fn tree_hash_2026(py: Python<'_>, blob: PyBuffer<u8>) -> PyResult<Bound<'_, 
     let mut cache = clvk_utils::TreeCache::default();
     let hash = clvk_utils::tree_hash_cached(&a, node, &mut cache);
     ChikToPython::to_python(&Bytes32::from(&hash.into()), py)
+}
+
+/// Re-encode a serde_2026 blob, preserving its tree hash. `max_size` caps
+/// the input length when supplied. The default and `level=None` select
+/// the fast compression level (0). Compare lengths to keep the more compact
+/// encoding.
+#[pyfunction]
+#[pyo3(signature = (blob, max_size=None, level=0))]
+pub fn reencode_2026<'py>(
+    py: Python<'py>,
+    blob: &[u8],
+    max_size: Option<usize>,
+    level: Option<i64>,
+) -> PyResult<Bound<'py, PyBytes>> {
+    let level = match level {
+        None => 0,
+        Some(l) if l < 0 => {
+            return Err(PyValueError::new_err(format!("negative level: {l}")));
+        }
+        // levels saturate, so clamping to u32::MAX doesn't change the result
+        Some(l) => u32::try_from(l).unwrap_or(u32::MAX),
+    };
+    let max_size = max_size.unwrap_or(blob.len());
+    // `&[u8]` only accepts `bytes`, which is immutable, so the blob can't
+    // change while the GIL is released.
+    let out = py
+        .detach(|| native_reencode_2026(blob, max_size, level))
+        .map_err(map_pyerr)?;
+    Ok(PyBytes::new(py, &out))
 }
 
 #[pyfunction]
@@ -751,9 +782,10 @@ impl Prover {
 
     pub fn get_qualities_for_challenge(
         &self,
+        py: Python<'_>,
         challenge: Bytes32,
     ) -> PyResult<Vec<PlotQualityChain>> {
-        let qualities = self.0.get_qualities_for_challenge(&challenge.to_bytes())?;
+        let qualities = py.detach(|| self.0.get_qualities_for_challenge(&challenge.to_bytes()))?;
         Ok(qualities
             .into_iter()
             .map(|q| PlotQualityChain {
@@ -840,15 +872,23 @@ pub fn validate_proof_v2(
 }
 
 #[pyo3::pyfunction]
-pub fn solve_proof(fragments: &PartialProof, plot_id: Bytes32, strength: u8, k: u8) -> Vec<u8> {
-    chik_pos2::solve_proof(
-        &chik_pos2::QualityChain {
-            chain_links: fragments.fragments,
-        },
-        &plot_id.to_bytes(),
-        k,
-        strength,
-    )
+pub fn solve_proof(
+    py: Python<'_>,
+    fragments: &PartialProof,
+    plot_id: Bytes32,
+    strength: u8,
+    k: u8,
+) -> Vec<u8> {
+    py.detach(|| {
+        chik_pos2::solve_proof(
+            &chik_pos2::QualityChain {
+                chain_links: fragments.fragments,
+            },
+            &plot_id.to_bytes(),
+            k,
+            strength,
+        )
+    })
 }
 
 /// Converts full proof bytes to quality string (does not validate the proof).
@@ -1121,6 +1161,7 @@ pub fn chik_rs(py: Python<'_>, m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_function(wrap_pyfunction!(compute_merkle_set_root, m)?)?;
     m.add_function(wrap_pyfunction!(tree_hash, m)?)?;
     m.add_function(wrap_pyfunction!(tree_hash_2026, m)?)?;
+    m.add_function(wrap_pyfunction!(reencode_2026, m)?)?;
     m.add_function(wrap_pyfunction!(get_puzzle_and_solution_for_coin, m)?)?;
     m.add_function(wrap_pyfunction!(get_puzzle_and_solution_for_coin2, m)?)?;
 

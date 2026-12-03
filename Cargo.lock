@@ -274,9 +274,9 @@ dependencies = [
 
 [[package]]
 name = "chik"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
- "chik-bls 0.55.0",
+ "chik-bls 0.56.0",
  "chik-client",
  "chik-consensus",
  "chik-datalayer",
@@ -284,9 +284,9 @@ dependencies = [
  "chik-puzzle-types",
  "chik-secp",
  "chik-serde",
- "chik-sha2 0.55.0",
+ "chik-sha2 0.56.0",
  "chik-ssl",
- "chik-traits 0.55.0",
+ "chik-traits 0.56.0",
  "clvk-traits",
  "clvk-utils",
  "clvkr",
@@ -311,13 +311,13 @@ dependencies = [
 
 [[package]]
 name = "chik-bls"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "arbitrary",
  "blst",
  "chik-serde",
- "chik-sha2 0.55.0",
- "chik-traits 0.55.0",
+ "chik-sha2 0.56.0",
+ "chik-traits 0.56.0",
  "chik_py_streamable_macro",
  "criterion",
  "hex",
@@ -333,18 +333,18 @@ dependencies = [
 
 [[package]]
 name = "chik-bls-fuzz"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
- "chik-bls 0.55.0",
+ "chik-bls 0.56.0",
  "libfuzzer-sys",
 ]
 
 [[package]]
 name = "chik-client"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "chik-protocol",
- "chik-traits 0.55.0",
+ "chik-traits 0.56.0",
  "futures-util",
  "thiserror 2.0.21",
  "tokio",
@@ -354,19 +354,19 @@ dependencies = [
 
 [[package]]
 name = "chik-consensus"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "arbitrary",
  "bitflags",
  "blocking-threadpool",
- "chik-bls 0.55.0",
+ "chik-bls 0.56.0",
  "chik-protocol",
  "chik-puzzle-types",
  "chik-puzzles",
- "chik-sha2 0.55.0",
- "chik-traits 0.55.0",
+ "chik-sha2 0.56.0",
+ "chik-traits 0.56.0",
  "chik_py_streamable_macro",
- "chik_streamable_macro 0.55.0",
+ "chik_streamable_macro 0.56.0",
  "clvk-fuzzing",
  "clvk-traits",
  "clvk-utils",
@@ -384,13 +384,13 @@ dependencies = [
 
 [[package]]
 name = "chik-consensus-fuzz"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
- "chik-bls 0.55.0",
+ "chik-bls 0.56.0",
  "chik-consensus",
  "chik-protocol",
- "chik-sha2 0.55.0",
- "chik-traits 0.55.0",
+ "chik-sha2 0.56.0",
+ "chik-traits 0.56.0",
  "clvk-fuzzing",
  "clvk-traits",
  "clvk-utils",
@@ -401,16 +401,16 @@ dependencies = [
 
 [[package]]
 name = "chik-datalayer"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "arbitrary",
  "bitvec",
  "chik-datalayer-macro",
  "chik-protocol",
- "chik-sha2 0.55.0",
- "chik-traits 0.55.0",
+ "chik-sha2 0.56.0",
+ "chik-traits 0.56.0",
  "chik_py_streamable_macro",
- "chik_streamable_macro 0.55.0",
+ "chik_streamable_macro 0.56.0",
  "clvk-utils",
  "expect-test",
  "hex",
@@ -430,7 +430,7 @@ dependencies = [
 
 [[package]]
 name = "chik-datalayer-fuzz"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "chik-datalayer",
  "libfuzzer-sys",
@@ -438,7 +438,7 @@ dependencies = [
 
 [[package]]
 name = "chik-datalayer-macro"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -458,17 +458,17 @@ dependencies = [
 
 [[package]]
 name = "chik-protocol"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "anyhow",
  "arbitrary",
- "chik-bls 0.55.0",
+ "chik-bls 0.56.0",
  "chik-pos2",
  "chik-serde",
- "chik-sha2 0.55.0",
- "chik-traits 0.55.0",
+ "chik-sha2 0.56.0",
+ "chik-traits 0.56.0",
  "chik_py_streamable_macro",
- "chik_streamable_macro 0.55.0",
+ "chik_streamable_macro 0.56.0",
  "clvk-traits",
  "clvk-utils",
  "clvkr",
@@ -484,12 +484,12 @@ dependencies = [
 
 [[package]]
 name = "chik-protocol-fuzz"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "arbitrary",
  "chik-protocol",
- "chik-sha2 0.55.0",
- "chik-traits 0.55.0",
+ "chik-sha2 0.56.0",
+ "chik-traits 0.56.0",
  "clvk-traits",
  "clvkr",
  "hex",
@@ -498,14 +498,14 @@ dependencies = [
 
 [[package]]
 name = "chik-puzzle-types"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "anyhow",
  "arbitrary",
- "chik-bls 0.55.0",
+ "chik-bls 0.56.0",
  "chik-protocol",
  "chik-puzzles",
- "chik-sha2 0.55.0",
+ "chik-sha2 0.56.0",
  "clvk-traits",
  "clvk-utils",
  "clvkr",
@@ -517,7 +517,7 @@ dependencies = [
 
 [[package]]
 name = "chik-puzzle-types-fuzz"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "chik-puzzle-types",
  "clvk-traits",
@@ -537,11 +537,11 @@ dependencies = [
 
 [[package]]
 name = "chik-secp"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "anyhow",
  "arbitrary",
- "chik-sha2 0.55.0",
+ "chik-sha2 0.56.0",
  "hex",
  "k256",
  "p256",
@@ -551,7 +551,7 @@ dependencies = [
 
 [[package]]
 name = "chik-serde"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "anyhow",
  "bincode",
@@ -572,7 +572,7 @@ dependencies = [
 
 [[package]]
 name = "chik-sha2"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "openssl",
  "sha2 0.10.9",
@@ -580,7 +580,7 @@ dependencies = [
 
 [[package]]
 name = "chik-ssl"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "getrandom 0.4.3",
  "rcgen",
@@ -591,18 +591,18 @@ dependencies = [
 
 [[package]]
 name = "chik-tools"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "bitflags",
  "blocking-threadpool",
- "chik-bls 0.55.0",
+ "chik-bls 0.56.0",
  "chik-consensus",
  "chik-protocol",
  "chik-puzzle-types",
  "chik-puzzles",
- "chik-sha2 0.55.0",
- "chik-traits 0.55.0",
- "chik_streamable_macro 0.55.0",
+ "chik-sha2 0.56.0",
+ "chik-traits 0.56.0",
+ "chik_streamable_macro 0.56.0",
  "clap",
  "clvk-traits",
  "clvk-utils",
@@ -626,17 +626,17 @@ dependencies = [
 
 [[package]]
 name = "chik-traits"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
- "chik-sha2 0.55.0",
- "chik_streamable_macro 0.55.0",
+ "chik-sha2 0.56.0",
+ "chik_streamable_macro 0.56.0",
  "pyo3",
  "thiserror 2.0.21",
 ]
 
 [[package]]
 name = "chik_py_streamable_macro"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "proc-macro-crate 1.3.1",
  "proc-macro2",
@@ -646,18 +646,18 @@ dependencies = [
 
 [[package]]
 name = "chik_rs"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "bincode",
- "chik-bls 0.55.0",
+ "chik-bls 0.56.0",
  "chik-client",
  "chik-consensus",
  "chik-datalayer",
  "chik-pos2",
  "chik-protocol",
- "chik-sha2 0.55.0",
+ "chik-sha2 0.56.0",
  "chik-ssl",
- "chik-traits 0.55.0",
+ "chik-traits 0.56.0",
  "clvk-utils",
  "clvkr",
  "pyo3",
@@ -677,7 +677,7 @@ dependencies = [
 
 [[package]]
 name = "chik_streamable_macro"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "proc-macro-crate 1.3.1",
  "proc-macro2",
@@ -687,7 +687,7 @@ dependencies = [
 
 [[package]]
 name = "chik_wasm"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "wasm-bindgen",
 ]
@@ -761,7 +761,7 @@ checksum = "c8d4a3bb8b1e0c1050499d1815f5ab16d04f0959b233085fb31653fbfc9d98f9"
 
 [[package]]
 name = "clvk-derive"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -770,9 +770,9 @@ dependencies = [
 
 [[package]]
 name = "clvk-fuzzing"
-version = "0.22.0"
+version = "0.23.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "28491fe2a65691edd738cfdd24e61d0fa054ac81b5fc49e387503e54088bb851"
+checksum = "2162de25768f1c2ee213bd6562ebf9a5a636e9ce56d8b11f9154966c684bf95b"
 dependencies = [
  "anyhow",
  "arbitrary",
@@ -786,9 +786,9 @@ dependencies = [
 
 [[package]]
 name = "clvk-traits"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
- "chik-bls 0.55.0",
+ "chik-bls 0.56.0",
  "chik-secp",
  "clvk-derive",
  "clvkr",
@@ -802,7 +802,7 @@ dependencies = [
 
 [[package]]
 name = "clvk-traits-fuzz"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "clvk-traits",
  "clvkr",
@@ -812,9 +812,9 @@ dependencies = [
 
 [[package]]
 name = "clvk-utils"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
- "chik-sha2 0.55.0",
+ "chik-sha2 0.56.0",
  "clvk-traits",
  "clvkr",
  "hex",
@@ -824,7 +824,7 @@ dependencies = [
 
 [[package]]
 name = "clvk-utils-fuzz"
-version = "0.55.0"
+version = "0.56.0"
 dependencies = [
  "clvk-fuzzing",
  "clvk-traits",
@@ -835,9 +835,9 @@ dependencies = [
 
 [[package]]
 name = "clvkr"
-version = "0.22.0"
+version = "0.23.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8ecbcc18546dcd9f16dd5d3e8eef4689c4212d1b628be3bc8f04a6137d969b0b"
+checksum = "ee9697ddb32bec7de6cde02ad833220c83a58e0daf254530060d3a86bbca0771"
 dependencies = [
  "bitflags",
  "bitvec",
@@ -1259,9 +1259,9 @@ checksum = "00b0228411908ca8685dba7fc2cdd70ec9990a6e753e89b6ac91a84c40fbaf4b"
 
 [[package]]
 name = "form_urlencoded"
-version = "1.2.1"
+version = "1.2.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e13624c2627564efccf4934284bdd98cbaa14e79b0b5a141218e507b3a823456"
+checksum = "afa489199eaffb1211795df1c6236ce1ad0d41a6fa45250add73e3b02420f06e"
 dependencies = [
  "percent-encoding",
 ]
@@ -1654,9 +1654,9 @@ dependencies = [
 
 [[package]]
 name = "idna"
-version = "1.0.3"
+version = "1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "686f825264d630750a544639377bae737628043f20d38bbc029e8f29ea968a7e"
+checksum = "3b0875f23caa03898994f6ddc501886a45c7d3d62d04d2d90788d47be1b1e4de"
 dependencies = [
  "idna_adapter",
  "smallvec",
@@ -1854,9 +1854,9 @@ checksum = "0717cef1bc8b636c6e1c1bbdefc09e6322da8a9321966e8928ef80d20f7f770f"
 
 [[package]]
 name = "linux-raw-sys"
-version = "0.9.4"
+version = "0.12.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cd945864f07fe9f5371a27ad7b52a172b4b499999f1d97574c9fa68373937e12"
+checksum = "32a66949e030da00e8c7d4434b251670a91556f4144941d37452769c25d58a53"
 
 [[package]]
 name = "litemap"
@@ -2105,9 +2105,9 @@ dependencies = [
 
 [[package]]
 name = "percent-encoding"
-version = "2.3.1"
+version = "2.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e3148f5046208a5d56bcfc03053e3ca6334e51da8dfb19b6cdc8b306fae3283e"
+checksum = "9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220"
 
 [[package]]
 name = "pin-project-lite"
@@ -2198,12 +2198,11 @@ checksum = "439ee305def115ba05938db6eb1644ff94165c5ab5e9420d1c1bcedbba909391"
 
 [[package]]
 name = "ppv-lite86"
-version = "0.2.19"
+version = "0.2.20"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2288c0e17cc8d342c712bb43a257a80ebffce59cdb33d5000d8348f3ec02528b"
+checksum = "77957b295656769bb8ad2b6a6b09d897d94f05c41b069aede1fcdaa675eaea04"
 dependencies = [
  "zerocopy",
- "zerocopy-derive",
 ]
 
 [[package]]
@@ -2572,15 +2571,15 @@ dependencies = [
 
 [[package]]
 name = "rustix"
-version = "1.0.7"
+version = "1.1.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c71e83d6afe7ff64890ec6b71d6a69bb8a610ab78ce364b3352876bb4c801266"
+checksum = "e5e76742e5294153d4dde1207dbec5bdd81eef6fabdc0d2118babadabfd858aa"
 dependencies = [
  "bitflags",
  "errno",
  "libc",
  "linux-raw-sys",
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -3097,13 +3096,14 @@ checksum = "8ecb6da28b8a351d773b68d5825ac39017e680750f980f3a1a85cd8dd28a47c1"
 
 [[package]]
 name = "url"
-version = "2.5.4"
+version = "2.5.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "32f8b686cadd1473f4bd0117a5d28d36b1ade384ea9b5069a1c40aefed7fda60"
+checksum = "f00cd2407bb42c0ef17be88d4cf020f5cceffd121665bac9b8b9493a369b3b1a"
 dependencies = [
  "form_urlencoded",
  "idna",
  "percent-encoding",
+ "serde",
 ]
 
 [[package]]
@@ -3377,13 +3377,14 @@ dependencies = [
 
 [[package]]
 name = "wnaf"
-version = "0.14.0"
+version = "0.14.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ab12e7090f27e2ffd9322651492942d50c2926094af30601e1964337db39daf1"
+checksum = "795ca18b3fdb5e62bf982199278341ddcf7ebf7d32e25e212ad05d496e95f6fa"
 dependencies = [
  "ff",
  "group",
  "hybrid-array",
+ "primefield",
 ]
 
 [[package]]
